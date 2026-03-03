@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+}
+
+/* LEFT SIDE */
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-logo {
+    width: 400px;
+}
+
+/* RIGHT SIDE */
+.right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+}
+
+.right h1 {
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.right h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    width: 320px;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* White buttons */
+.btn-light {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Blue button */
+.btn-dark {
+    background-color: #1d9bf0;
+    color: #fff;
+}
+
+/* Outline buttons */
+.btn-outline {
+    width: 320px;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #333;
+    background-color: transparent;
+    color: #f4f4f4;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    width: 320px;
+    margin: 10px 0;
+}
+
+.divider hr {
+    flex: 1;
+    border: 0.5px solid #333;
+}
+
+.divider span {
+    margin: 0 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.terms {
+    width: 320px;
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+.terms a {
+    color: #1d9bf0;
+    text-decoration: none;
+}
+
+.signin-section {
+    margin-top: 40px;
+}
+
+.signin-section h3 {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    font-size: 13px;
+    color: #777;
+}
+
+.footer-links a {
+    color: #777;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}

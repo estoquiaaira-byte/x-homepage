@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>x.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <img src="Screenshot 2026-03-03 071904.png" alt="X Logo" class="main-logo">
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <h1>Happening now</h1>
+        <h2>Join today.</h2>
+
+        <button class="btn btn-light">
+            <img src="logo.webp" class="icon">
+            Sign up with Google
+        </button>
+
+        <button class="btn btn-light">
+            <img src="apple.png" class="icon">
+            Sign up with Apple
+        </button>
+
+        <div class="divider">
+            <hr>
+            <span>OR</span>
+            <hr>
+        </div>
+
+        <button class="btn btn-dark" onclick="downloadFile()">Create account</button>
+
+        <p class="terms">
+            By signing up, you agree to the 
+            <a href="#">Terms of Service</a> and 
+            <a href="#">Privacy Policy</a>, including 
+            <a href="#">Cookie Use</a>.
+        </p>
+
+        <div class="signin-section">
+            <h3>Already have an account?</h3>
+            <button class="btn btn-outline" onclick="downloadFile()">Sign in</button>
+            <button class="btn btn-outline" onclick="downloadFile()">Get Grok</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Download the X App</a>
+        <a href="#">Grok</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Ads info</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Brand Resources</a>
+        <a href="#">Advertising</a>
+        <a href="#">Marketing</a>
+        <a href="#">X for Business</a>
+        <a href="#">Developers</a>
+        <a href="#">News</a>
+        <a href="#">Settings</a>
+        <span>© 2026 X Corp.</span>
+    </div>
+</footer>
+
+</body>
+
+<script>
+function downloadFile() {
+    const content = "Welcome to X Clone!\n\nThank you for signing up.";
+    
+    const blob = new Blob([content], { type: "text/plain" });
+    const url = URL.createObjectURL(blob);
+
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "welcome.txt";
+    document.body.appendChild(a);
+    a.click();
+
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+}
+</script>
+</html>
